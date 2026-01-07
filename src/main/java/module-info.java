@@ -3,6 +3,7 @@ module com.example.lab12 {
     requires javafx.fxml;
     requires javafx.graphics;
     requires javafx.base;
+    requires java.xml;
 
 
     opens com.example.lab12 to javafx.fxml;
